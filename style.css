@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap');
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    background-image:linear-gradient(white,rgb(81, 77, 77)) ;
+    justify-content: center;
+    position: relative;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.main {
+    display: none;
+}
+
+.question {
+    font-size: 6em;
+    border: 5px solid black;
+    border-radius: 15px;
+    margin-bottom:75px;
+    padding: 15px;
+    background-image: linear-gradient(rgb(33, 33, 37),white);
+}
+
+.ans-row {
+    padding: 1em;
+    box-sizing: border-box;
+    display: flex;
+}
+
+.answer {
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 65px; height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    margin: .5em;
+    cursor: pointer;
+    transition: all 200ms linear;
+    padding: 30px;
+    font-size:45px;
+}
+
+.answer:hover {
+    color:red;
+    margin :30px;
+    border: 3px solid black;
+    transform:  scale(1.4);
+}
+
+.container_h3{
+    margin-bottom: 10px;
+}
+
+.start-btn {
+    font-size: 150px;
+    padding: 40px;
+    border: 1px solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 700ms all;
+}
+
+.start-btn:hover {
+    background-image: linear-gradient(rgb(61, 59, 59),rgb(0, 0, 0));
+    color:red;
+    transform: scale(1.2);
+    border: 6px solid rgb(83, 83, 76);
+
+}
